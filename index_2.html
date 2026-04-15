@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Smart Quiz App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="container">
+
+  <h2>Smart Quiz App</h2>
+
+ 
+  <div id="setupScreen">
+    <input type="text" id="topicInput" placeholder="Enter Topic" />
+    <input type="number" id="numInput" placeholder="No. of Questions" />
+    <input type="number" id="timeInput" placeholder="Time per question (sec)" />
+    <button id="startBtn">Start Quiz</button>
+  </div>
+
+ 
+  <div id="loader" style="display:none;">Loading questions...</div>
+
+  <div id="quizScreen" style="display:none;">
+    <div id="timer"></div>
+    <h3 id="questionText"></h3>
+    <div id="options"></div>
+  </div>
+
+  
+  <div id="resultScreen" style="display:none;">
+    <h2>Quiz Finished</h2>
+    <h3 id="scoreText"></h3>
+    <button onclick="location.reload()">Restart</button>
+  </div>
+
+ 
+  <div id="history">
+    <h3>Previous Quizzes</h3>
+    <ul id="historyList"></ul>
+  </div>
+
+</div>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
